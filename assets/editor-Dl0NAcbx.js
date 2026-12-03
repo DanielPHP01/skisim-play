@@ -1,4 +1,4 @@
-import{$ as e,C as t,D as n,Dn as r,Gt as i,It as a,Lt as o,Nn as s,On as c,Q as l,Qn as u,Qt as d,Rn as f,Rt as p,T as m,Wt as h,Z as g,Zn as _,Zt as v,at as y,bn as b,c as x,ct as S,en as C,et as w,g as T,h as E,hn as D,kt as O,mn as k,nr as A,nt as j,ot as M,pn as N,r as P,rn as F,st as I,tt as ee,z as L}from"./dom-CyVWXWot.js";var R=2,z=2e4,B=16763210,te=3530913,ne=9,V=1200,H=`
+import{$ as e,C as t,D as n,Dn as r,Gt as i,It as a,Lt as o,Nn as s,On as c,Q as l,Qn as u,Qt as d,Rn as f,Rt as p,T as m,Wt as h,Z as g,Zn as _,Zt as v,at as y,bn as b,c as x,ct as S,en as C,et as w,g as T,h as E,hn as D,kt as O,mn as k,nr as A,nt as j,ot as M,pn as N,r as P,rn as F,st as I,tt as ee,z as L}from"./dom-BoMY5v6n.js";var R=2,z=2e4,B=16763210,te=3530913,ne=9,V=1200,H=`
   attribute vec3 aAcross;
   attribute float aSide;
   const float MIN_HALF_M = 0.35;
