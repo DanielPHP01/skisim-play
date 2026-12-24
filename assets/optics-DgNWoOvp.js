@@ -1,4 +1,4 @@
-import{C as e,dt as t,ft as n,ht as r,lt as i,mt as a,st as o}from"./context-C9bEnAs9.js";import{C as s,Ft as c,Qt as l,St as u,Tt as d,Zt as f,at as p,o as m,p as h,s as ee}from"./three.module-Csi2WDer.js";import{J as g}from"./pose-ClxVG8I5.js";var _=1/5.2,v=1.38,y=.25,b=1.85,x=1.35,te=2.3,ne=1.4,re=.45,ie=.72,ae=.45,oe=`
+import{C as e,dt as t,ft as n,ht as r,lt as i,mt as a,st as o}from"./context-D7o54mP9.js";import{C as s,Ft as c,Qt as l,St as u,Tt as d,Zt as f,at as p,o as m,p as h,s as ee}from"./three.module-Csi2WDer.js";import{J as g}from"./pose-BEGwkLfH.js";var _=1/5.2,v=1.38,y=.25,b=1.85,x=1.35,te=2.3,ne=1.4,re=.45,ie=.72,ae=.45,oe=`
   attribute float aSize;
   attribute float aAlpha;
   attribute float aRot;
